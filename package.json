@@ -1,0 +1,29 @@
+{
+  "name": "backend-handson",
+  "version": "1.0.0",
+  "description": "A codebase for nodejs and mongodb handson",
+  "license": "ISC",
+  "author": "ambikakumarkewat",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+     "start": "node src/index.js",
+      "dev": "nodemon -r dotenv/config --experimental-json-modules src/index.js"
+  },
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "cloudinary": "^2.9.0",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.6",
+    "dotenv": "^17.2.4",
+    "express": "^5.2.1",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^9.2.0",
+    "mongoose-aggregate-paginate-v2": "^1.1.4",
+    "multer": "^2.0.2"
+  },
+  "devDependencies": {
+    "node": "^25.6.1",
+    "nodemon": "^3.1.11"
+  }
+}
